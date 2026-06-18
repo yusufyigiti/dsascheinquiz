@@ -1,0 +1,2032 @@
+[
+  {
+    "id": 1,
+    "page": 3,
+    "category": "Suchen in Folgen",
+    "question": "Die erfolglose Suche (Ausgabe: NO_KEY) ist bei sequentieller und binärer Suche in der selben Komplexitätsklasse.",
+    "options": {
+      "A": "Wahr, sie sind in der selben Komplexitätsklasse",
+      "B": "Falsch, die sequentielle Suche ist Schneller bei der erfolglosen Suche",
+      "C": "Falsch, die binäre Suche ist Schneller bei der erfolglosen Suche",
+      "D": "Falsch, man kann es nicht abschätzen in welcher Komplexitätsklasse dieser Fall liegt"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 2,
+    "page": 5,
+    "category": "Suchen in Folgen",
+    "question": "Welche Zeitkomplexität hat die sequenzielle Suche im besten Fall laut Vorlesung? n: Länge der Eingabefolge",
+    "options": {
+      "A": "Ο(𝑛)",
+      "B": "Ο 𝑛<sup>2</sup>",
+      "C": "Ο log 𝑛",
+      "D": "Ο 1"
+    },
+    "answer": "D",
+    "figure": false
+  },
+  {
+    "id": 3,
+    "page": 7,
+    "category": "Suchen in Folgen",
+    "question": "Was ist eine Vorraussetzung für die binäre Suche?",
+    "options": {
+      "A": "Die Liste muss mindestens 10 Elemente haben",
+      "B": "Die Liste muss sortiert sein",
+      "C": "Die Liste darf nur Zahlen enthalten",
+      "D": "Die Liste muss Duplikate enthalten"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 4,
+    "page": 9,
+    "category": "Suchen in Folgen",
+    "question": "Welche Suche aus der Vorlesung kann für eine Folge mit nicht eindeutig sortierten Elementen verwendet werden?",
+    "options": {
+      "A": "Die sequenzielle Suche",
+      "B": "Die binäre Suche",
+      "C": "Die sequenzielle und binäre Suche",
+      "D": "Keine Suchmethode aus der Vorlesung kann dafür verwendet werden"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 5,
+    "page": 11,
+    "category": "Suchen in Folgen",
+    "question": "Welche Suche aus der Vorlesung ist schneller, wenn sich der gesuchte Schlüssel an erster Stelle in der Folge befindet? Für Folgen mit mindestens 3 Elementen.",
+    "options": {
+      "A": "Die sequenzielle Suche",
+      "B": "Die binäre Suche",
+      "C": "Die sequenzielle und binäre Suche",
+      "D": "Keine Suchmethode aus der Vorlesung kann dafür verwendet werden"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 6,
+    "page": 13,
+    "category": "Queue",
+    "question": "Welche Werte befinden sich nach der Ausführung des Codes noch in der Queue? Reihenfolge: Erster Wert in Antwort ist der erste Wert in der Queue",
+    "options": {
+      "A": "2 2 3",
+      "B": "2 2 2 3",
+      "C": "2 2 2 2 3",
+      "D": "9 2 2 2 3"
+    },
+    "answer": "B",
+    "figure": true
+  },
+  {
+    "id": 7,
+    "page": 15,
+    "category": "Listen und Array",
+    "question": "Welche Datenstruktur ermöglicht einen effizienten Zugriff auf Elemente an einer beliebigen Position?",
+    "options": {
+      "A": "Array",
+      "B": "Einfach verkettete Liste",
+      "C": "Doppelt verkettete Liste",
+      "D": "Stack"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 8,
+    "page": 17,
+    "category": "Listen und Array",
+    "question": "Welche Operation ist in einer einfach verketteten Liste langsamer im Vergleich zu einem Array?",
+    "options": {
+      "A": "Einfügen am Anfang",
+      "B": "Zugriff auf ein Element durch Index",
+      "C": "Löschen am Ende",
+      "D": "Sequentielle Suche nach einen Schlüsselwert"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 9,
+    "page": 19,
+    "category": "Stack",
+    "question": "Welche Werte befinden sich nach der Ausführung des Codes in der Konsole? Reihenfolge: Erster Wert in Antwort ist der erste Wert in Konsole",
+    "options": {
+      "A": "4 2 0 3 0",
+      "B": "4 2 3 0 4",
+      "C": "4 2 0 0 3",
+      "D": "4 2 3 0 0"
+    },
+    "answer": "A",
+    "figure": true
+  },
+  {
+    "id": 10,
+    "page": 21,
+    "category": "Queue",
+    "question": "Welche Werte befinden sich nach der Ausführung des Codes in der Konsole? Reihenfolge: Erster Wert in Antwort ist der erste Wert in Konsole",
+    "options": {
+      "A": "4 7 3 3 6",
+      "B": "7 4 3 6 3",
+      "C": "4 7 3 3 3",
+      "D": "4 7 4 3 3"
+    },
+    "answer": "C",
+    "figure": true
+  },
+  {
+    "id": 11,
+    "page": 23,
+    "category": "Listen und Array",
+    "question": "Welche Operation ist in einer doppelt verketteten Liste Schneller als in einer einfach verketteten Liste?",
+    "options": {
+      "A": "Einfügen am Anfang",
+      "B": "Einfügen am Ende",
+      "C": "Löschen am Anfang",
+      "D": "Einfügen in der Mitte"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 12,
+    "page": 25,
+    "category": "Stack",
+    "question": "Welche Werte befinden sich nach der Ausführung des Codes noch auf dem Stack? Reihenfolge: Erster Wert in Antwort ist der oberste Wert auf dem Stack",
+    "options": {
+      "A": "6 10 7 7 1",
+      "B": "6 7 5 1",
+      "C": "7 7 5 8",
+      "D": "6 5 1 8"
+    },
+    "answer": "B",
+    "figure": true
+  },
+  {
+    "id": 13,
+    "page": 27,
+    "category": "Listen und Array",
+    "question": "Welche Datenstruktur folgt dem Last-In-First-Out (LIFO) Prinzip?",
+    "options": {
+      "A": "Array",
+      "B": "Einfach verkettete Liste",
+      "C": "Stack",
+      "D": "Queue"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 14,
+    "page": 29,
+    "category": "Listen und Array",
+    "question": "Welche Operation ist in einer Queue nicht definiert?",
+    "options": {
+      "A": "Enqueue",
+      "B": "Dequeue",
+      "C": "Peek",
+      "D": "Push"
+    },
+    "answer": "D",
+    "figure": false
+  },
+  {
+    "id": 15,
+    "page": 31,
+    "category": "Iterator",
+    "question": "Was ist ein Iterator in der Programmierung?",
+    "options": {
+      "A": "Eine Datenstruktur zur Speicherung von Elementen",
+      "B": "Eine Datenstruktur mit welcher man einfachen Zugriff auf eine andere Datenstruktur hat",
+      "C": "Eine Funktion zum Sortieren von Elementen in einem Array",
+      "D": "Ein Konzept zur Erstellung von Benutzeroberflächen"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 16,
+    "page": 33,
+    "category": "Iterator",
+    "question": "Welche Funktionen bietet ein Iterator an?",
+    "options": {
+      "A": "add() und remove()",
+      "B": "next() und previous()",
+      "C": "next() und remove()",
+      "D": "push() und pop()"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 17,
+    "page": 35,
+    "category": "Iterator",
+    "question": "In welcher Reihenfolge müssen die Methoden eingesetzt werden, damit jedes Element der Liste einmal zurückgegeben und anschließend aus der Liste entfernt wird? Fülle die Lücken.",
+    "options": {
+      "A": "[1] it.hasNext(); [2] System.out.println(it.next()); [3] it.remove();",
+      "B": "[1] it.hasNext(); [2] it.remove(); [3] System.out.println(it.next());",
+      "C": "[1] myList.isEmpty(); [2] System.out.println(it.next()); [3] it.remove();",
+      "D": "[1] myList.isEmpty(); [2] it.remove(); [3] System.out.println(it.next());"
+    },
+    "answer": "A",
+    "figure": true
+  },
+  {
+    "id": 18,
+    "page": 37,
+    "category": "Iterator",
+    "question": "Was passiert, wenn ein Iterator das Ende der Datenstruktur erreicht hat und next() aufgerufen wird?",
+    "options": {
+      "A": "Der Iterator kehrt zum Anfang der Datenstruktur zurück",
+      "B": "Der Iterator gibt null zurück",
+      "C": "Der Iterator bleibt stehen und gibt immer das letzte Element zurück",
+      "D": "Es wird eine Exception geworfen"
+    },
+    "answer": "D",
+    "figure": false
+  },
+  {
+    "id": 19,
+    "page": 39,
+    "category": "Collections",
+    "question": "Welche der folgenden Datenstrukturen erlaubt Duplikate?",
+    "options": {
+      "A": "Set",
+      "B": "List",
+      "C": "Map",
+      "D": "Queue"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 20,
+    "page": 41,
+    "category": "Collections",
+    "question": "Welche der folgenden Aussagen über die Map-Schnittstelle in Java ist korrekt?",
+    "options": {
+      "A": "Maps in Java erlauben Duplikate von Schlüsseln, aber nicht von Werten",
+      "B": "Maps in Java erlauben Duplikate von Werten, aber nicht von Schlüsseln",
+      "C": "Maps in Java erlauben keine Duplikate von Schlüsseln oder Werten",
+      "D": "Maps in Java erlauben Duplikate von Schlüsseln und Werten"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 21,
+    "page": 43,
+    "category": "Collections",
+    "question": "Welche der folgenden Methoden überprüft, ob ein bestimmter Schlüssel in einer Map vorhanden ist?",
+    "options": {
+      "A": "contains()",
+      "B": "hasKey()",
+      "C": "containsKey()",
+      "D": "keyExists()"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 22,
+    "page": 45,
+    "category": "Generics",
+    "question": "Was ist der Vorteil der Verwendung von Generics in Java?",
+    "options": {
+      "A": "Generics erhöhen die Laufzeitleistung der Anwendung",
+      "B": "Generics ermöglichen die Erstellung von wiederverwendbarem Code und bieten Typsicherheit",
+      "C": "Generics erleichtern die Integration von externen Bibliotheken",
+      "D": "Generics reduzieren den Speicherbedarf der Anwendung"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 23,
+    "page": 47,
+    "category": "Generics",
+    "question": "Welche der folgenden Symbole wird verwendet, um Generics in Java zu definieren?",
+    "options": {
+      "A": "&lt;&gt;",
+      "B": "[]",
+      "C": "()",
+      "D": "{}"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 24,
+    "page": 49,
+    "category": "Generics",
+    "question": "Welche der folgenden Aussagen über die Verwendung von Generics ist korrekt?",
+    "options": {
+      "A": "Generics können nur für Klassen verwendet werden",
+      "B": "Generics können nicht für Methoden verwendet werden",
+      "C": "Generics können für Klassen, Interfaces und Methoden verwendet werden",
+      "D": "Generics können nicht für Interfaces aber für Records verwendet werden"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 25,
+    "page": 51,
+    "category": "Sortieralgorithmen",
+    "question": "Welcher Sortieralgorithmus hat immer eine Laufzeitkomplextität von 𝑂(𝑛<sup>2</sup>)?",
+    "options": {
+      "A": "SelectionSort",
+      "B": "MergeSort",
+      "C": "BubbleSort",
+      "D": "InsertionSort"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 26,
+    "page": 53,
+    "category": "Sortieralgorithmen",
+    "question": "Welcher Sortieralgorithmus entspricht der visuellen Darstellung?",
+    "options": {
+      "A": "SelectionSort",
+      "B": "BubbleSort",
+      "C": "QuickSort",
+      "D": "InsertionSort"
+    },
+    "answer": "B",
+    "figure": true
+  },
+  {
+    "id": 27,
+    "page": 55,
+    "category": "Sortieralgorithmen",
+    "question": "Welcher Sortieralgorithmus hat im Allgemeinen die beste Laufzeitkomplexität?",
+    "options": {
+      "A": "QuickSort",
+      "B": "MergeSort",
+      "C": "BubbleSort",
+      "D": "InsertionSort"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 28,
+    "page": 57,
+    "category": "Sortieralgorithmen",
+    "question": "Welcher Sortieralgorithmus verwendet die Divide-and-Conquer Strategie?",
+    "options": {
+      "A": "SelectionSort",
+      "B": "BubbleSort",
+      "C": "QuickSort",
+      "D": "InsertionSort"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 29,
+    "page": 59,
+    "category": "Sortieralgorithmen",
+    "question": "Welcher Sortieralgorithmus entspricht der visuellen Darstellung?",
+    "options": {
+      "A": "SelectionSort",
+      "B": "BubbleSort",
+      "C": "QuickSort",
+      "D": "InsertionSort"
+    },
+    "answer": "A",
+    "figure": true
+  },
+  {
+    "id": 30,
+    "page": 61,
+    "category": "Sortieralgorithmen",
+    "question": "Welcher Sortieralgorithmus ist instabil?",
+    "options": {
+      "A": "SelectionSort",
+      "B": "MergeSort",
+      "C": "BubbleSort",
+      "D": "InsertionSort"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 31,
+    "page": 63,
+    "category": "Sortieralgorithmen",
+    "question": "Welcher Sortieralgorithmus ist laut Vorlesung auf einer zufällig sortierten, sehr großen Liste (&gt; 1000 Elemente) am effizientesten?",
+    "options": {
+      "A": "SelectionSort",
+      "B": "BubbleSort",
+      "C": "QuickSort",
+      "D": "InsertionSort"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 32,
+    "page": 65,
+    "category": "Sortieralgorithmen",
+    "question": "Welcher Sortieralgorithmus ist auf einer (fast) sortierten, sehr großen Liste (&gt; 1000 Elemente) am effizientesten?",
+    "options": {
+      "A": "SelectionSort",
+      "B": "BubbleSort",
+      "C": "QuickSort",
+      "D": "InsertionSort"
+    },
+    "answer": "D",
+    "figure": false
+  },
+  {
+    "id": 33,
+    "page": 67,
+    "category": "Sortieralgorithmen",
+    "question": "Welcher Sortieralgorithmus ist auf einer kleinen Liste (&lt;50 Elemente) am effizientesten?",
+    "options": {
+      "A": "SelectionSort",
+      "B": "BubbleSort",
+      "C": "QuickSort",
+      "D": "InsertionSort"
+    },
+    "answer": "D",
+    "figure": false
+  },
+  {
+    "id": 34,
+    "page": 69,
+    "category": "Sortieralgorithmen",
+    "question": "Welcher Sortieralgorithmus entspricht der visuellen Darstellung?",
+    "options": {
+      "A": "SelectionSort",
+      "B": "BubbleSort",
+      "C": "QuickSort",
+      "D": "InsertionSort"
+    },
+    "answer": "D",
+    "figure": true
+  },
+  {
+    "id": 35,
+    "page": 71,
+    "category": "Sortieralgorithmen",
+    "question": "Welcher Sortieralgorithmus entspricht der visuellen Darstellung?",
+    "options": {
+      "A": "SelectionSort",
+      "B": "BubbleSort",
+      "C": "QuickSort",
+      "D": "InsertionSort"
+    },
+    "answer": "C",
+    "figure": true
+  },
+  {
+    "id": 36,
+    "page": 73,
+    "category": "Komplexität",
+    "question": "Wofür wird Komplextitätsabschätzung hauptsächlich verwendet?",
+    "options": {
+      "A": "Zur Bewertung der Wachstumsrate eines Programms",
+      "B": "Zur Identifizierung von Fehlern im Code",
+      "C": "Zur Vorhersage des Verhaltens eines Programms unter ganz bestimmten Bedingungen",
+      "D": "Zur Analyse der Code- Portabilität zwischen verschiedenen Plattformen"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 37,
+    "page": 75,
+    "category": "Komplexität",
+    "question": "Wofür wird die 𝑂-Notation verwendet?",
+    "options": {
+      "A": "Zur Abschätzung einer unteren Schranke",
+      "B": "Zur Abschätzung der durchschnittlichen Laufzeit",
+      "C": "Zur Abschätzung einer oberen Schranke",
+      "D": "Zur Abschätzung von Ausnahmefällen"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 38,
+    "page": 77,
+    "category": "Komplexität",
+    "question": "Welche Komplexitätsklasse ist höher als 𝑂(𝑛)?",
+    "options": {
+      "A": "𝑂(𝑛 log 𝑛)",
+      "B": "1000 ∙ 𝑂(𝑛)",
+      "C": "𝑂(1)",
+      "D": "𝑂(log 𝑛)"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 39,
+    "page": 79,
+    "category": "Komplexität",
+    "question": "In welcher Komplexitätsklasse liegt folgende Funktion 𝑓 𝑛 = 240 𝑛<sup>2</sup> + 400 𝑛 log 2𝑛 + 260 𝑛<sup>3</sup> + 2<sup>𝑛</sup> + 𝑛<sup>1000</sup>",
+    "options": {
+      "A": "𝑂(𝑛 log 𝑛)",
+      "B": "𝑂(2<sup>𝑛</sup>)",
+      "C": "𝑂(𝑛<sup>1000</sup>)",
+      "D": "𝑂(𝑛<sup>3</sup>)"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 40,
+    "page": 81,
+    "category": "Komplexität",
+    "question": "In welcher Komplexitätsklasse liegt folgende Funktion 𝑓 𝑛 = 240 𝑛<sup>2</sup> + 400 𝑛 log 2𝑛 + 260 𝑛<sup>3</sup> + 2𝑛 + 𝑛<sup>1000</sup>",
+    "options": {
+      "A": "𝑂(𝑛 log 𝑛)",
+      "B": "𝑂(2<sup>𝑛</sup>)",
+      "C": "𝑂(𝑛<sup>1000</sup>)",
+      "D": "𝑂(𝑛<sup>3</sup>)"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 41,
+    "page": 83,
+    "category": "Bäume",
+    "question": "Was ist eine passende Definition eines Baumes?",
+    "options": {
+      "A": "Ein Baum besteht aus einem Stamm und Ästen und Blättern",
+      "B": "Ein Baum besteht aus mehreren Wurzeln, Knoten und Blättern",
+      "C": "Ein Baum besteht aus Verbindungen, Teilbäumen, Blättern und Früchten",
+      "D": "Ein Baum besteht aus einer Wurzel, Knoten, Kanten und Blättern"
+    },
+    "answer": "D",
+    "figure": false
+  },
+  {
+    "id": 42,
+    "page": 85,
+    "category": "Bäume",
+    "question": "Welcher Begriff beschreibt einen Knoten, der keinen Elternknoten hat?",
+    "options": {
+      "A": "Innerer Knoten",
+      "B": "Äußerer Knoten",
+      "C": "Wurzel",
+      "D": "Blatt"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 43,
+    "page": 87,
+    "category": "Bäume",
+    "question": "Welcher Begriff beschreibt einen Knoten, der einen inneren Knoten als Elternknoten hat?",
+    "options": {
+      "A": "Innerer Knoten oder Blatt",
+      "B": "Wurzel",
+      "C": "Innerer Knoten",
+      "D": "Blatt"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 44,
+    "page": 89,
+    "category": "Bäume",
+    "question": "Welcher Begriff beschreibt einen Knoten, der keine Kindknoten hat?",
+    "options": {
+      "A": "Innerer Knoten oder Blatt",
+      "B": "Wurzel",
+      "C": "Innerer Knoten",
+      "D": "Blatt"
+    },
+    "answer": "D",
+    "figure": false
+  },
+  {
+    "id": 45,
+    "page": 91,
+    "category": "Bäume",
+    "question": "Welche der Aussagen über einen spezifischen Baum ist korrekt?",
+    "options": {
+      "A": "Das größte Niveau des Baums ist größer als die Höhe des Baums",
+      "B": "Die Höhe des Baums ist größer als das größte Niveau des Baums",
+      "C": "Die Höhe des Baums ist gleich dem größten Niveau des Baums",
+      "D": "Keine der Aussagen ist korrekt"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 46,
+    "page": 93,
+    "category": "Bäume",
+    "question": "Der Elternknoten eines Knotens in einem Baum ist immer eindeutig. (Laut Vorlesung)",
+    "options": {
+      "A": "Aussage ist wahr",
+      "B": "Aussage ist falsch, es kann auch 2 Elternknoten geben (aber nicht mehr als zwei)",
+      "C": "Aussage ist falsch, es kann auch mehr Elternknoten geben (insbesondere mehr als 2)",
+      "D": "Aussage hängt davon ab was für eine Art von Baum es ist."
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 47,
+    "page": 95,
+    "category": "Bäume",
+    "question": "Was sind Geschwisterknoten in einem Baum?",
+    "options": {
+      "A": "Knoten, die keine Kinder haben",
+      "B": "Knoten, die keine Eltern haben",
+      "C": "Knoten, die denselben Elternknoten haben",
+      "D": "Knoten, die am weitesten von der Wurzel entfernt sind"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 48,
+    "page": 97,
+    "category": "Bäume",
+    "question": "Was ist die minimale Höhe eines normalen Baums mit n Knoten? (Für n &gt; 1)",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "log 𝑛",
+      "D": "𝑛"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 49,
+    "page": 99,
+    "category": "Bäume",
+    "question": "Was ist die maximale Höhe eines normalen Baums mit 2𝑛 Knoten?",
+    "options": {
+      "A": "log 𝑛",
+      "B": "𝑛",
+      "C": "𝑛 + log 𝑛",
+      "D": "2𝑛"
+    },
+    "answer": "D",
+    "figure": false
+  },
+  {
+    "id": 50,
+    "page": 101,
+    "category": "Binärbäume",
+    "question": "Welche Aussage über einen Binärbaum ist korrekt?",
+    "options": {
+      "A": "Ein Binärbaum hat höchstens 2 Werte pro Knoten",
+      "B": "Ein Binärbaum hat höchstens 2 Knoten",
+      "C": "Ein Binärbaum hat höchstens 2 Kinder pro Knoten",
+      "D": "Ein Binärbaum hat 2 Wurzeln"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 51,
+    "page": 103,
+    "category": "Binärbäume",
+    "question": "Wie viele Kinder hat ein innerer Knoten in einem vollständigen Binärbaum?",
+    "options": {
+      "A": "Immer 2",
+      "B": "Bis 2",
+      "C": "0 oder 2",
+      "D": "Mehr als 2"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 52,
+    "page": 105,
+    "category": "Binärbäume",
+    "question": "Welche Aussage über einen vollen Binärbaum ist falsch?",
+    "options": {
+      "A": "Er hat immer eine gerade Anzahl von Knoten",
+      "B": "Jeder Knoten hat 0 oder 2 Kinder",
+      "C": "Er kann leer sein",
+      "D": "Er kann unausgeglichen sein"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 53,
+    "page": 107,
+    "category": "Binärbäume",
+    "question": "Was ist die maximale Anzahl der Knoten eines vollständigen Binärbaums der Höhe h?",
+    "options": {
+      "A": "2 ∙ ℎ",
+      "B": "ℎ<sup>2</sup>",
+      "C": "2<sup>ℎ</sup>",
+      "D": "2<sup>ℎ</sup> − 1"
+    },
+    "answer": "D",
+    "figure": false
+  },
+  {
+    "id": 54,
+    "page": 109,
+    "category": "Binärbäume",
+    "question": "Welche Aussage ist korrekt?",
+    "options": {
+      "A": "Ein voller Binärbaum ist immer ein vollständiger Binärbaum",
+      "B": "Ein voller Binärbaum ist niemals ein vollständiger Binärbaum",
+      "C": "Ein vollständiger Binärbaum ist immer ein voller Binärbaum",
+      "D": "Ein vollständiger Binärbaum ist niemals ein voller Binärbaum"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 55,
+    "page": 111,
+    "category": "Traversierung von Bäumen",
+    "question": "Welche Reihenfolge beschreibt die Inorder-Traversierung eines Baumes korrekt?",
+    "options": {
+      "A": "Knoten, linker Teibaum, rechter Teilbaum",
+      "B": "Linker Teilbaum, Knoten, rechter Teilbaum",
+      "C": "Rechter Teilbaum, Wurzel, linker Teilbaum",
+      "D": "Knoten, rechter Teilbaum, linker Teilbaum"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 56,
+    "page": 113,
+    "category": "Traversierung von Bäumen",
+    "question": "Welche Traversierungs- Reihenfolge beschreibt der gegebene Code?",
+    "options": {
+      "A": "Preorder",
+      "B": "Inorder",
+      "C": "Postorder",
+      "D": "Levelorder"
+    },
+    "answer": "B",
+    "figure": true
+  },
+  {
+    "id": 57,
+    "page": 115,
+    "category": "Traversierung von Bäumen",
+    "question": "Was ist ein charakterstisches Merkmal der Postorder-Traversierung. Für Bäume mit mehr als einem Knoten.",
+    "options": {
+      "A": "Die Wurzel wird als erstes besucht",
+      "B": "Die Blätter werden als erstes besucht",
+      "C": "Die Traversierung erfolgt von links nach rechts",
+      "D": "Die Kinder eines Knotens werden vor dem Knoten besucht"
+    },
+    "answer": "D",
+    "figure": false
+  },
+  {
+    "id": 58,
+    "page": 117,
+    "category": "Traversierung von Bäumen",
+    "question": "Welche Traversierungs- Reihenfolge beschreibt der gegebene Code?",
+    "options": {
+      "A": "Preorder",
+      "B": "Inorder",
+      "C": "Postorder",
+      "D": "Levelorder"
+    },
+    "answer": "A",
+    "figure": true
+  },
+  {
+    "id": 59,
+    "page": 119,
+    "category": "Traversierung von Bäumen",
+    "question": "Welche Aussage ist über die Levelorder-Traversierung korrekt?",
+    "options": {
+      "A": "Es wird zuerst die Wurzel besucht",
+      "B": "Es werden zuerst die tiefsten Knoten besucht",
+      "C": "Es enthält weniger Knoten als Preorder/Inorder/Postorder",
+      "D": "Es gibt mehrere Möglichkeiten die Levelorder Traversierung anzugeben"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 60,
+    "page": 121,
+    "category": "Traversierung von Bäumen",
+    "question": "Welche Traversierungs- Reihenfolge beschreibt der gegebene Code?",
+    "options": {
+      "A": "Preorder",
+      "B": "Inorder",
+      "C": "Postorder",
+      "D": "Levelorder"
+    },
+    "answer": "C",
+    "figure": true
+  },
+  {
+    "id": 61,
+    "page": 123,
+    "category": "Traversierung von Bäumen",
+    "question": "1 55 Was ist die Inorder Traversierung des Baums? 53 90 95",
+    "options": {
+      "A": "1, 50, 53, 55, 90, 95",
+      "B": "50, 1, 53, 55, 90, 95",
+      "C": "53, 50, 1, 55, 90, 95",
+      "D": "50, 1, 55, 53, 90, 95"
+    },
+    "answer": "A",
+    "figure": true
+  },
+  {
+    "id": 62,
+    "page": 125,
+    "category": "Traversierung von Bäumen",
+    "question": "1 55 Was ist die Preorder Traversierung des Baums? 53 90 95",
+    "options": {
+      "A": "1, 53, 50, 55, 90, 95",
+      "B": "50, 1, 53, 55, 90, 95",
+      "C": "53, 50, 1, 55, 90, 95",
+      "D": "50, 1, 55, 53, 90, 95"
+    },
+    "answer": "D",
+    "figure": true
+  },
+  {
+    "id": 63,
+    "page": 127,
+    "category": "Suchbäume",
+    "question": "Welche Aussage über binäre Suchbäume ist korrekt? n: Anzahl der Knoten",
+    "options": {
+      "A": "Binäre Suchbäume erfordern keine spezielle Ordnung der Schlüssel",
+      "B": "Die Suchzeit in einem binären Suchbaum beträgt im Durchschnitt 𝑂(log 𝑛)",
+      "C": "Binäre Suchbäume haben immer eine Höhe von log 𝑛",
+      "D": "Die Operation Suchen hat im Best- und Worst-case die gleiche Komplexität"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 64,
+    "page": 129,
+    "category": "Suchbäume",
+    "question": "Was ist ein Vorteil eines balancierten binären Suchbaums gegenüber einem unbalancierten?",
+    "options": {
+      "A": "Schnellere Suchzeiten",
+      "B": "Einfachere Implementierung",
+      "C": "Geringerer Speicherverbrauch",
+      "D": "Höhere Baumhöhe"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 65,
+    "page": 131,
+    "category": "Suchbäume",
+    "question": "Einfügen, Suchen und Löschen in einem Suchbaum liegen in derselben Komplextitätsklasse. Es geht hierbei um den Best case sowie den Worst case.",
+    "options": {
+      "A": "Aussage ist wahr",
+      "B": "Aussage ist falsch, Einfügen liegt in einer höheren Komplexitätsklasse",
+      "C": "Aussage ist falsch, Suchen liegt in einer höheren Komplexitätsklasse",
+      "D": "Aussage ist falsch, Löschen liegt in einer höheren Komplexitätsklasse"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 66,
+    "page": 133,
+    "category": "AVL-Bäume",
+    "question": "Wie viele Kinder kann ein Knoten in einem AVL-Baum maximal haben",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "Unendlich"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 67,
+    "page": 135,
+    "category": "AVL-Bäume",
+    "question": "Wie viele Rotationsmöglichkeiten gibt es in einem AVL-Baum?",
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "6",
+      "D": "8"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 68,
+    "page": 137,
+    "category": "AVL-Bäume",
+    "question": "Was ist der Hauptvorteil eines AVL-Baums gegenüber einem normalen binären Suchbaum?",
+    "options": {
+      "A": "Sie benötigen weniger Speicherplatz",
+      "B": "Sie erlauben eine beliebige Anzahl von Kindern pro Knoten",
+      "C": "Sie haben bessere Suchzeiten",
+      "D": "Sie könne Duplikate von Schlüsseln enthalten"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 69,
+    "page": 139,
+    "category": "AVL-Bäume",
+    "question": "Welche Operationen können das Gleichgewicht eines AVL-Baums stören?",
+    "options": {
+      "A": "Aktualisieren eines Knotenwerts",
+      "B": "Suchen nach einem Knoten",
+      "C": "Löschen von Knoten",
+      "D": "In Konsole ausgeben"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 70,
+    "page": 141,
+    "category": "AVL-Bäume",
+    "question": "Welche der Aussagen ist wahr?",
+    "options": {
+      "A": "AVL-Bäume erlauben beliebige Höhenunterschiede zwischen den Teilbäumen",
+      "B": "AVL-Bäume garantieren keine logarithmische Suchzeit",
+      "C": "AVL-Bäume können keine Duplikate von Schlüsseln enthalten",
+      "D": "AVL-Bäume sind immer vollständig ausbalanciert"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 71,
+    "page": 143,
+    "category": "AVL-Bäume",
+    "question": "Welche Rotation wird verwendet, um ein Ungleichgewicht im AVL- Baum zu beheben, wenn ein Knoten im rechten Teilbaum seines linken Kindes eingefügt wird?",
+    "options": {
+      "A": "Links-Rotation",
+      "B": "Rechts-Rotation",
+      "C": "Links-Rechts-Rotation",
+      "D": "Rechts-Links-Rotation"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 72,
+    "page": 145,
+    "category": "AVL-Bäume",
+    "question": "Was gilt bei einem AVL-Baum der vollständig ist? Definition vollständig: letztes Tutorium",
+    "options": {
+      "A": "Alle Balancen sind 0",
+      "B": "Beim Einfügen von 2 beliebigen Knoten ist keine Rotation nötig",
+      "C": "Es sind entweder alle Balancen positiv oder negativ",
+      "D": "Das AVL-Kriterium wäre nicht erfüllt und es sind Rotationen nötig, um dies auszugleichen"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 73,
+    "page": 147,
+    "category": "2-3-4-Bäume",
+    "question": "Was ist ein 2-3-4-Baum?",
+    "options": {
+      "A": "Ein Baum, der nur aus 2, 3 oder 4 Knoten besteht",
+      "B": "Ein binärer Suchbaum mit einer maximalen Höhe von 4",
+      "C": "Ein ausgewogener Suchbaum, der 2, 3 oder 4 Kinder pro Knoten haben kann",
+      "D": "Ein ausgewogener Suchbaum, der 2, 3 oder 4 Schlüsselwerte pro Knoten haben kann"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 74,
+    "page": 149,
+    "category": "2-3-4-Bäume",
+    "question": "Welche Aussage ist falsch?",
+    "options": {
+      "A": "Ein 2-3-4-Baum „wächst“ immer weiter nach oben",
+      "B": "Ein 2-3-4-Baum „wächst“ immer weiter nach unten",
+      "C": "Ein 2-3-4-Baum wird immer breiter nach unten",
+      "D": "Ein 2-3-4-Baum kann als Wurzel einen 4 Knoten haben"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 75,
+    "page": 151,
+    "category": "Rot-Schwarz-Bäume",
+    "question": "Welche Farbe haben die Blätter in einem Rot-Schwarz-Baum?",
+    "options": {
+      "A": "Rot",
+      "B": "Schwarz",
+      "C": "Rot oder schwarz",
+      "D": "Keine Farbe"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 76,
+    "page": 153,
+    "category": "Rot-Schwarz-Bäume",
+    "question": "Welche Farbe hat die Wurzel in einem Rot-Schwarz-Baum?",
+    "options": {
+      "A": "Rot",
+      "B": "Schwarz",
+      "C": "Rot oder schwarz",
+      "D": "Keine Farbe"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 77,
+    "page": 155,
+    "category": "Rot-Schwarz-Bäume",
+    "question": "Welche Farbe haben die Kinder eines roten Knotens in einem Rot- Schwarz-Baum?",
+    "options": {
+      "A": "Rot",
+      "B": "Schwarz",
+      "C": "Rot oder schwarz",
+      "D": "Keine Farbe"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 78,
+    "page": 157,
+    "category": "Rot-Schwarz-Bäume",
+    "question": "Ein 2-3-4-Baum kann eindeutig in einen Rot-Schwarz-Baum umgewandelt werden.",
+    "options": {
+      "A": "Wahr",
+      "B": "Falsch, da es mehrere Möglichkeiten bei der Umwandlung von einem 2-Knoten gibt",
+      "C": "Falsch, da es mehrere Möglichkeiten bei der Umwandlung von einem 3-Knoten gibt",
+      "D": "Falsch, da es mehrere Möglichkeiten bei der Umwandlung von einem 4-Knoten gibt"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 79,
+    "page": 159,
+    "category": "B-Bäume",
+    "question": "Wie wird die Ordnung eines B-Baums definiert?",
+    "options": {
+      "A": "Die maximale Anzahl von Ebenen im Baum (ohne Wurzel)",
+      "B": "Die maximale Anzahl von Kindern pro Seite",
+      "C": "Die maximale Anzahl von Schlüsseln pro Seite (Ausnahme Wurzel)",
+      "D": "Die minimale Anzahl von Schlüsseln pro Seite (Ausnahme Wurzel)"
+    },
+    "answer": "D",
+    "figure": false
+  },
+  {
+    "id": 80,
+    "page": 161,
+    "category": "B-Bäume",
+    "question": "Wie viele Verweise darf eine Seite maximal haben wenn der Baum die Ordnung m hat?",
+    "options": {
+      "A": "m + 1",
+      "B": "m",
+      "C": "2m + 1",
+      "D": "2m"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 81,
+    "page": 163,
+    "category": "B-Bäume",
+    "question": "Welche Aussage über B-Bäume ist falsch?",
+    "options": {
+      "A": "Alle Schlüssel sind in aufsteigender Reihenfolge gespeichert",
+      "B": "Jeder Pfad von der Wurzel zu einem Blatt hat die gleiche Länge",
+      "C": "Sei n die Anzahl an Schlüsseln im Baum, die Höhe des Baums ist log(n)",
+      "D": "Es können keine Duplikate von Schlüsseln existieren"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 82,
+    "page": 165,
+    "category": "Trie",
+    "question": "Was ist ein Trie?",
+    "options": {
+      "A": "Eine Art von binärem Suchbaum",
+      "B": "Ein Graph ohne gerichtete Kanten",
+      "C": "Eine spezielle Form von Hash- Map",
+      "D": "Eine Datenstruktur für Zeichenketten"
+    },
+    "answer": "D",
+    "figure": false
+  },
+  {
+    "id": 83,
+    "page": 167,
+    "category": "Trie",
+    "question": "Was passiert in einem Trie, wenn ein Wort eingefügt wird, welches teilweise bereits vorhanden ist?",
+    "options": {
+      "A": "Der gesamte Trie wird neu aufgebaut",
+      "B": "Neue Knoten werden für die fehlenden Zeichen erstellt",
+      "C": "Das Wort wird nicht eingefügt",
+      "D": "Der Trie wird in zwei seperate Tries aufgeteilt"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 84,
+    "page": 169,
+    "category": "Trie",
+    "question": "Welcher Trie entsteht wenn man in eine leeren Trie die Wörter „gehen“ und „gelaufen“ einfügt? Das Alphabet seien alle kleinen Buchstaben [a-z]",
+    "options": {
+      "A": "g e h gehen l gelaufen",
+      "B": "g h gehen l gelaufen",
+      "C": "g e h gehen g e l gelaufen",
+      "D": "e n h gehen g e l a u f e n gelaufen"
+    },
+    "answer": "A",
+    "figure": true
+  },
+  {
+    "id": 85,
+    "page": 171,
+    "category": "Patricia-Bäume",
+    "question": "Was für Daten speichert man in Patricia-Bäumen hauptsächlich?",
+    "options": {
+      "A": "Zeichenketten",
+      "B": "Zahlen",
+      "C": "Matrizen",
+      "D": "Binärbäume"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 86,
+    "page": 173,
+    "category": "Patricia-Bäume",
+    "question": "Was ist ein charakteristisches Merkmal von Patricia-Bäumen im Vergleich zu normalen Tries?",
+    "options": {
+      "A": "Sie verwenden Balancierungstechniken",
+      "B": "Sie komprimieren Pfade von TrieNodes",
+      "C": "Sie sind immer binär",
+      "D": "Sie speichern nur die Suffixe und nicht das komplette Wort"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 87,
+    "page": 175,
+    "category": "Patricia-Bäume",
+    "question": "Was passiert, wenn zwei Zeichenketten dasselbe Präfix in einem Patricia-Baum teilen?",
+    "options": {
+      "A": "Sie werden in komplett getrennte Teilbäume gespeichert",
+      "B": "Sie werden in demselben Knoten gespeichert",
+      "C": "Das gemeinsame Präfix wird einmal gespeichert und danach verzweigt sich der Baum",
+      "D": "Eine der Zeichenketten kann nicht im Baum gespeichert werden"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 88,
+    "page": 177,
+    "category": "Präfix-Bäume",
+    "question": "Was ist ein charakteristisches Merkmal von Präfix-Bäumen?",
+    "options": {
+      "A": "Weniger Knoten werden benötigt",
+      "B": "Redundante Infos werden nicht gespeichert",
+      "C": "Wörter können schneller eingefügt werden",
+      "D": "Der Baum ist balancierter"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 89,
+    "page": 179,
+    "category": "Präfix-Bäume",
+    "question": "Welche Wörter enthält der <sup>Hand</sup> 4<sup> s chrift</sup> 6<sup> e n</sup> gegebene Präfixbaum?<sub> b</sub> all",
+    "options": {
+      "A": "Hand, Handschriften, Handball",
+      "B": "Handschrift, Handschriften, Handball",
+      "C": "Hand, Handschrift, Handschriften",
+      "D": "Hand, Handschrift, Handschriften, Handball"
+    },
+    "answer": "D",
+    "figure": true
+  },
+  {
+    "id": 90,
+    "page": 181,
+    "category": "Heaps",
+    "question": "Was ist ein Heap?",
+    "options": {
+      "A": "Eine Art von sortiertem Array",
+      "B": "Eine Datenstruktur zur Speicherung von Zeichenketten",
+      "C": "Ein Baum bei dem jeder Knoten größer bzw. kleiner als seine Kinder ist",
+      "D": "Eine Hash-Tabelle"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 91,
+    "page": 183,
+    "category": "Heaps",
+    "question": "Welche Zeitkomplexität hat das Einfügen eines Elements in einen Heap? Wir betrachten den durchschnittlichen Fall. n: Anzahl der Elemente im Heap",
+    "options": {
+      "A": "𝑂(1)",
+      "B": "𝑂(log 𝑛)",
+      "C": "𝑂(𝑛)",
+      "D": "𝑂(𝑛 log 𝑛)"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 92,
+    "page": 185,
+    "category": "Heaps",
+    "question": "Was passiert beim Einfügen eines Elements in einen Heap?",
+    "options": {
+      "A": "Das Element wird als neue Wurzel eingefügt",
+      "B": "Das Element wird einfach ans Ende des Heaps eingefügt",
+      "C": "Das Element wird ans Ende des Heaps eingefügt und muss evtl. aufsteigen",
+      "D": "Das Element wird irgendwo eingefügt und dann wird der Heap neu aufgebaut (Heapify)"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 93,
+    "page": 187,
+    "category": "Heaps",
+    "question": "Welche Zeitkomplexität hat das Löschen eines Elements in einem Heap? Wir betrachten den durchschnittlichen Fall. n: Anzahl der Elemente im Heap",
+    "options": {
+      "A": "𝑂(1)",
+      "B": "𝑂(log 𝑛)",
+      "C": "𝑂(𝑛)",
+      "D": "𝑂(𝑛 log 𝑛)"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 94,
+    "page": 189,
+    "category": "Heaps",
+    "question": "Kann ein Heap als binärer Suchbaum betrachtet werden?",
+    "options": {
+      "A": "Ja, nur in einem Min-Heap",
+      "B": "Ja, nur in einem Max-Heap",
+      "C": "Ja, in einem beliebigen Heap",
+      "D": "Nein, er hat einen anderen Aufbau"
+    },
+    "answer": "D",
+    "figure": false
+  },
+  {
+    "id": 95,
+    "page": 191,
+    "category": "Heaps",
+    "question": "Wie funktioniert HeapSort?",
+    "options": {
+      "A": "Durch wiederholtes Einfügen in den Heap",
+      "B": "Durch wiederholtes Löschen aus dem Heap",
+      "C": "Gebe Levelorder vom Heap aus",
+      "D": "Durch Heapify"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 96,
+    "page": 193,
+    "category": "Heaps",
+    "question": "Ein Min-Heap eines beliebigen aber festen Arrays kann niemals gleich dem Max-Heap eines Arrays sein.",
+    "options": {
+      "A": "Aussage ist wahr, es gilt für alle möglichen Arrays",
+      "B": "Aussage ist wahr, es gilt für bestimmte Arrays",
+      "C": "Aussage ist falsch, alles bis auf die Wurzel ist gleich",
+      "D": "Aussage ist falsch, es gibt immer viele Unterschiede"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 97,
+    "page": 195,
+    "category": "Heaps",
+    "question": "Was passiert mit einem Heap wenn ein beliebiges Element verändert wird? Also der Schlüsselwert wird verändert.",
+    "options": {
+      "A": "Der Heap-Aufbau ändert sich nicht",
+      "B": "Der Heap-Aufbau ändert sich, aber nur in einem Min-Heap",
+      "C": "Der Heap-Aufbau ändert sich, aber nur in einem Max-Heap",
+      "D": "Der Heap-Aufbau ändert sich meistens"
+    },
+    "answer": "D",
+    "figure": false
+  },
+  {
+    "id": 98,
+    "page": 197,
+    "category": "Heaps",
+    "question": "Welche Aussage über die Höhe eines Heaps mit n Elementen ist wahr?",
+    "options": {
+      "A": "Die Höhe eines Heaps beträgt immer log 𝑛",
+      "B": "Die Höhe eines Heaps beträgt höchstens log 𝑛 , insbesondere auch weniger als log 𝑛",
+      "C": "Die Höhe eines Heaps kann 𝑛 erreichen",
+      "D": "Die Höhe eines Heaps beträgt höchstens 𝑛, insbesondere auch mehr als log(𝑛)"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 99,
+    "page": 199,
+    "category": "Heaps",
+    "question": "Kann ein Heap Duplikate enthalten?",
+    "options": {
+      "A": "Ja, aber nur in einem Min-Heap",
+      "B": "Ja, aber nur in einem Max-Heap",
+      "C": "Ja, in jedem Heap",
+      "D": "Nein"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 100,
+    "page": 201,
+    "category": "Graphen",
+    "question": "Welche Aussage ist falsch über symmetrische Graphen?",
+    "options": {
+      "A": "Jede Kante geht in beide Richtungen",
+      "B": "Jeder symmetrische gerichtete Graph ist ein ungerichteter Graph",
+      "C": "Bestimmte symmetrische gerichtete Graphne sind ungerichtete Graphen",
+      "D": "Ein symmetrischer Graph hat immer einen Zyklus"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 101,
+    "page": 203,
+    "category": "Graphen",
+    "question": "Wie lautet die Kantenliste für einen gerichteten Graphen mit den Kanten {(1, 2), (2, 2), (2, 3)}",
+    "options": {
+      "A": "3, 3, 1, 2, 2, 2, 2, 3",
+      "B": "3, 3, 1, 2, 3, 2, 2, 2",
+      "C": "2, 3, 1, 2, 2, 2, 2, 3",
+      "D": "3, 2, 1, 2, 3, 2, 2, 2"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 102,
+    "page": 205,
+    "category": "Graphen",
+    "question": "Wie lautet die Knotenliste für einen gerichteten Graphen mit den Kanten {(1, 2), (2, 2), (2, 3)}",
+    "options": {
+      "A": "3, 3, 1, 2, 2, 2, 3",
+      "B": "3, 3, 1, 2, 2, 2, 3, 0",
+      "C": "3, 3, 2, 2, 1, 2, 2, 3",
+      "D": "3, 3, 1, 2, 1, 2, 3, 0"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 103,
+    "page": 207,
+    "category": "Graphen",
+    "question": "Wie effizient kann man in einer Adjazenzmatrix überprüfen ob eine Kante existiert? 𝑛 = |𝑉| und 𝑚 = |𝐸|",
+    "options": {
+      "A": "O(1)",
+      "B": "O(log n)",
+      "C": "O(m)",
+      "D": "O(n)"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 104,
+    "page": 209,
+    "category": "Breitensuche, Tiefensuche, Topol. Sortierung",
+    "question": "Was ist das eigentliche Ziel der Breitensuche in einem Graphen?",
+    "options": {
+      "A": "Den kürzesten Weg in einem Graphen finden",
+      "B": "Einen Knoten suchen",
+      "C": "Minimalen Spannbaum finden",
+      "D": "Alle Knoten in einer bestimmten Reihenfolge ordnen"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 105,
+    "page": 211,
+    "category": "Breitensuche, Tiefensuche, Topol. Sortierung",
+    "question": "Was wird durch die Breitensuche ebenfalls berechnet?",
+    "options": {
+      "A": "Den kürzesten Weg in einem Graphen von einem Startknoten zu einem anderen Knoten (insbesondere nicht alle Knoten)",
+      "B": "Den kürzesten Weg in einem Graphen von einem Startknoten zu allen anderen Knoten finden",
+      "C": "Alle möglichen minimalen Spannbäume finden",
+      "D": "Alle Knoten in einer bestimmten Reihenfolge ordnen"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 106,
+    "page": 213,
+    "category": "Breitensuche, Tiefensuche, Topol. Sortierung",
+    "question": "Welche Datenstruktur wird typischerweise in der Breitensuche verwendet?",
+    "options": {
+      "A": "Stack",
+      "B": "Queue",
+      "C": "Array",
+      "D": "Hashmap"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 107,
+    "page": 215,
+    "category": "Breitensuche, Tiefensuche, Topol. Sortierung",
+    "question": "Welche Datenstruktur wird typischerweise in der Tiefensuche verwendet?",
+    "options": {
+      "A": "Stack",
+      "B": "Queue",
+      "C": "Array",
+      "D": "Hashmap"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 108,
+    "page": 217,
+    "category": "Breitensuche, Tiefensuche, Topol. Sortierung",
+    "question": "Was kann man nach einer erfolgreich angewendeten Tiefensuche ebenfalls vom Graphen ablesen?",
+    "options": {
+      "A": "Alle minimalen Spannbäume",
+      "B": "Den kürzesten Weg vom Startknoten zu allen Knoten",
+      "C": "Alle topologischen Sortierungen des Graphen",
+      "D": "Eine topologische Sortierung des Graphen"
+    },
+    "answer": "D",
+    "figure": false
+  },
+  {
+    "id": 109,
+    "page": 219,
+    "category": "Breitensuche, Tiefensuche, Topol. Sortierung",
+    "question": "Was ist die topologische Sortierung eines Graphen?",
+    "options": {
+      "A": "Es kommt von Topologie: „Lehre von der Lage und Anordnung“. Also den Graphen am besten anordnen, damit man ihn gut darstellen / lesen kann",
+      "B": "Anhand der topologischen Sortierung kann man in ungewichteten Graphen einfach Knoten suchen",
+      "C": "Eine Reihenfolge der Knoten, die sicherstellt, dass für jede gerichtete Kante der Startknoten vor dem Endknoten kommt",
+      "D": "Sie gibt die Kanten des Graphen in aufsteigender Reihenfolge an"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 110,
+    "page": 221,
+    "category": "Breitensuche, Tiefensuche, Topol. Sortierung",
+    "question": "Welche Art von Graph kann topologisch sortiert werden?",
+    "options": {
+      "A": "Ein ungerichteter azyklischer Graph",
+      "B": "Ein ungerichteter Graph",
+      "C": "Ein gerichteter azyklischer Graph",
+      "D": "Ein gerichteter zyklischer Graph"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 111,
+    "page": 223,
+    "category": "Breitensuche, Tiefensuche, Topol. Sortierung",
+    "question": "Was ist ein Unterschied zwischen Breitensuche und Tiefensuche?",
+    "options": {
+      "A": "Breitensuche verwendet einen Stack, Tiefensuche eine Queue",
+      "B": "Breitensuche findet immer den kürzesten Weg und Tiefensuche den längsten Weg zu allen Knoten",
+      "C": "Breitensuche ist immer effizienter als Tiefensuche",
+      "D": "Breitensuche ist wie Levelorder bei Bäumen, Tiefensuche wie Preorder bei Bäumen"
+    },
+    "answer": "D",
+    "figure": false
+  },
+  {
+    "id": 112,
+    "page": 225,
+    "category": "Breitensuche, Tiefensuche, Topol. Sortierung",
+    "question": "Welche Art von Knoten wird in der Breitensuche als nächstes besucht?",
+    "options": {
+      "A": "Ein zufällig ausgewählter Knoten in der Queue",
+      "B": "Der zuerst entdeckte, aber noch nicht besuchte Nachbarknoten",
+      "C": "Der am weitesten entfernte Knoten",
+      "D": "Der Knoten mit den wenigsten ausgehenden Kanten"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 113,
+    "page": 227,
+    "category": "Dijkstra- / A*- / Bellman-Ford-Algorithmus",
+    "question": "Wofür sind die Algorithmen Dijkstra- / A*- / Bellman-Ford- Algorithmus?",
+    "options": {
+      "A": "Den kürzesten Weg in einem Graphen finden",
+      "B": "Einen minimalen Spannbaum finden",
+      "C": "Zyklen im Graphen erkennen",
+      "D": "Der Knoten mit den wenigsten ausgehenden Kanten bestimmen"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 114,
+    "page": 229,
+    "category": "Dijkstra- / A*- / Bellman-Ford-Algorithmus",
+    "question": "Welche Datenstruktur wird typischerweise im Dijkstra-Algorithmus verwendet?",
+    "options": {
+      "A": "Stack",
+      "B": "Queue",
+      "C": "Array",
+      "D": "Priority-Queue"
+    },
+    "answer": "D",
+    "figure": false
+  },
+  {
+    "id": 115,
+    "page": 231,
+    "category": "Dijkstra- / A*- / Bellman-Ford-Algorithmus",
+    "question": "Was ist der Vorteil von A*-Algorithmus gegenüber dem Dijkstra- Algorithmus?",
+    "options": {
+      "A": "Es können auch negative Kanten korrekt bearbeitet werden",
+      "B": "Es wird eine Heuristik verwendet",
+      "C": "Es werden bestimmte Knoten im Vorhinein aus dem Graphen entfernt",
+      "D": "Es werden bestimmte Kanten im Vorhinein aus dem Graphen entfernt"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 116,
+    "page": 233,
+    "category": "Dijkstra- / A*- / Bellman-Ford-Algorithmus",
+    "question": "Was ist der Vorteil vom Bellman-Ford-Algorithmus im Vergleich zum Dijkstra- und A*-Algorithmus?",
+    "options": {
+      "A": "Es können auch negative Kanten korrekt bearbeitet werden",
+      "B": "Es wird eine Heuristik verwendet",
+      "C": "Es werden bestimmte Knoten im Vorhinein aus dem Graphen entfernt",
+      "D": "Es können auch ungerichtete Graphen korrekt und sinnvoll bearbeitet werden"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 117,
+    "page": 235,
+    "category": "Dijkstra- / A*- / Bellman-Ford-Algorithmus",
+    "question": "Was ist der Vorteil vom Dijkstra- und A*-Algorithmus im Vergleich zum Bellman-Ford Algorithmus ?",
+    "options": {
+      "A": "Es können auch negative Kanten korrekt bearbeitet werden",
+      "B": "Es wird eine Heuristik verwendet",
+      "C": "Es werden bestimmte Knoten im Vorhinein aus dem Graphen entfernt",
+      "D": "Es können auch ungerichtete Graphen korrekt und sinnvoll bearbeitet werden"
+    },
+    "answer": "D",
+    "figure": false
+  },
+  {
+    "id": 118,
+    "page": 237,
+    "category": "Dijkstra- / A*- / Bellman-Ford-Algorithmus",
+    "question": "Was passiert, wenn der Bellman-Ford-Algorithmus einen Zyklus mit negativem Gesamtgewicht entdeckt?",
+    "options": {
+      "A": "Er läuft unendlich lange",
+      "B": "Er bricht ab und gibt die bisherig berechneten Distanzen zurück",
+      "C": "Er kann keine kürzesten Wege berechnen und gibt eine entsprechende Meldung zurück",
+      "D": "Er findet trotzdem die kürzesten Distanzen und gibt diese zurück"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 119,
+    "page": 239,
+    "category": "Dijkstra- / A*- / Bellman-Ford-Algorithmus",
+    "question": "Wie unterscheidet sich der A-Algorithmus vom Dijkstra-Algorithmus hinsichtlich der Priorisierung der Knoten?",
+    "options": {
+      "A": "Der A*-Algorithmus verwendet eine einfache Queue",
+      "B": "Der A*-Algorithmus priorisiert Knoten nur nach heuristischem Wert",
+      "C": "Der A*-Algorithmus priorisiert Knoten nach der Summe von bisheriger Distanz und heuristischem Wert",
+      "D": "Der A*-Algorithmus priorisiert Knoten nach dem Zufallsprinzip"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 120,
+    "page": 241,
+    "category": "Dijkstra- / A*- / Bellman-Ford-Algorithmus",
+    "question": "Welche Aussage ist über den Dijkstra- und A*-Algorithmus korrekt?",
+    "options": {
+      "A": "Beide Algorithmen verwenden genau eine Priority-Queue",
+      "B": "Beide Algorithmen verwenden eine heuristische Funktion",
+      "C": "Beide Algorithmen können negative Kantengewichte handhaben",
+      "D": "Beide Algorithmen sind gleich schnell"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 121,
+    "page": 243,
+    "category": "Dijkstra- / A*- / Bellman-Ford-Algorithmus",
+    "question": "Warum ist der Dijkstra Algorithmus nicht geeignet für Graphen mit negativen Gewichten?",
+    "options": {
+      "A": "Weil er eine Prioritätswarteschlange verwendet",
+      "B": "Weil er eventuell falsche Gewichte berechnet",
+      "C": "Weil er eine heuristische Funktion benötigt",
+      "D": "Weil er dadurch in einer viel höheren Komplexitätsklasse liegt"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 122,
+    "page": 245,
+    "category": "Euler und Hamilton",
+    "question": "Was ist ein Euler‘scher Weg in einem Graphen?",
+    "options": {
+      "A": "Ein Weg, der alle Knoten genau einmal besucht",
+      "B": "Ein Weg, der alle Kanten genau einmal benutzt",
+      "C": "Ein Weg, der den Spannbaum des Graphen dargestellt",
+      "D": "Ein Weg, der den Graphen als Array darstellt"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 123,
+    "page": 247,
+    "category": "Euler und Hamilton",
+    "question": "Was ist ein Hamilton‘scher Kreis in einem Graphen?",
+    "options": {
+      "A": "Ein Kreis, der alle Kanten genau einmal benutzt mit Startknoten = Endknoten",
+      "B": "Ein Kreis, der alle Knoten genau einmal besucht mit Startknoten = Endknoten",
+      "C": "Ein Kreis, der alle Knoten mit mehr als 3 eingehenden Kanten verbindet",
+      "D": "Ein Kreis der den Graphen als Spannbaum darstellen kann"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 124,
+    "page": 249,
+    "category": "Euler und Hamilton",
+    "question": "Welche Bedingung muss ein ungerichteter Graph erfüllen, um einen Euler‘schen Kreis zu besitzen?",
+    "options": {
+      "A": "Alle Knoten müssen eine gerade Anzahl von Kanten haben",
+      "B": "Der Graph muss eine starke Zusammenhangskomponente haben",
+      "C": "Der Graph muss ein Baum sein",
+      "D": "Ungerichtete Graphen können keinen Euler‘schen Kreis besitzen"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 125,
+    "page": 251,
+    "category": "Spannbaum",
+    "question": "Was ist ein minimaler Spannbaum?",
+    "options": {
+      "A": "Ein Baum, der alle Knoten eines Graphen mit den minimalen Kosten verbindet",
+      "B": "Ein Baum, der minimal viele Knoten enthält",
+      "C": "Ein Teilgraph, der alle Knoten zweimal verbindet",
+      "D": "Ein Graph, der minimal viele Kanten enthält (insbesondere das auch nicht alle Knoten verbunden sind)"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 126,
+    "page": 253,
+    "category": "Spannbaum",
+    "question": "Welcher Algorithmus berechnet den minimalen Spannbaum?",
+    "options": {
+      "A": "Dijkstra-Algorithmus",
+      "B": "Bellman-Ford-Algorithmus",
+      "C": "Floyd-Warshall-Algorithmus",
+      "D": "Kruskal-Algorithmus"
+    },
+    "answer": "D",
+    "figure": false
+  },
+  {
+    "id": 127,
+    "page": 255,
+    "category": "Spannbaum",
+    "question": "Was ist der erste Schritt im Kruskal-Algorithmus?",
+    "options": {
+      "A": "Sortiere alle Kanten nach absteigender Reihenfolge ihrer Gewichte",
+      "B": "Füge alle Kanten in den Spannbaum ein",
+      "C": "Sortiere alle Kanten nach aufsteigender Reihenfolge ihrer Gewichte",
+      "D": "Finde die kürzeste Kante und füge sie zum Spannbaum hinzu"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 128,
+    "page": 257,
+    "category": "Spannbaum",
+    "question": "Was passiert, wenn im Kruskal-Algorithmus eine Kante zu einem Zyklus führt?",
+    "options": {
+      "A": "Die Kante wird in den Spannbaum aufgenommen",
+      "B": "Der Algorithmus wird abgebrochen",
+      "C": "Die Kante wird verworfen",
+      "D": "Eine neue Kante wird hinzugefügt, um den Zyklus zu entfernen"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 129,
+    "page": 259,
+    "category": "Spannbaum",
+    "question": "Welche Aussage über minimalen Spannbaum und kürzesten Pfad ist korrekt?",
+    "options": {
+      "A": "Ein minimaler Spannbaum enthält immer den kürzesten Pfad zwischen allen Knoten",
+      "B": "Ein minimaler Spannbaum minimiert die Summe der Kanten, nicht unbedingt den kürzesten Pfad zwischen zwei Knoten",
+      "C": "Ein minimaler Spannbaum enthält niemals einen kürzesten Pfad zwischen zwei Knoten",
+      "D": "Ein minimaler Spannbaum minimiert die Anzahl von Knoten um kürzere Pfade zu schaffen"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 130,
+    "page": 261,
+    "category": "Fluss in Graphen",
+    "question": "Was ist ein korrekter Fluss in einem gerichteten Graphen?",
+    "options": {
+      "A": "Ein Fluss, der die Kapazitätsbeschränkungen der Kanten verletzt",
+      "B": "Ein Fluss, bei dem der gesamte Fluss von einer Quelle zu einem Ziel fließt",
+      "C": "Ein Fluss, der die Kapazitätsbeschränkungen der Kanten und die Flusserhaltung an jedem Knoten außer der Quelle und dem Ziel einhält",
+      "D": "Ein Fluss, der die Länge der Kanten maximiert"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 131,
+    "page": 263,
+    "category": "Fluss in Graphen",
+    "question": "Was versteht man unter dem maximalen Fluss in einem Netzwerk?",
+    "options": {
+      "A": "Der höchste Fluss, der von der Senke zur Quelle gelangen kann",
+      "B": "Der höchste Fluss, der von der Quelle zur Senke gelangen kann",
+      "C": "Der Fluss in allen Kanten summiert",
+      "D": "Der Gesamtfluss minus die Kapazität der größten Kante."
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 132,
+    "page": 265,
+    "category": "Fluss in Graphen",
+    "question": "Welcher Algorithmus wird häufig zur Berechnung des maximalen Flusses in einem Netzwerk verwendet?",
+    "options": {
+      "A": "Dijkstra-Algorithmus",
+      "B": "Bellman-Ford-Algorithmus",
+      "C": "Ford-Fulkerson-Algorithmus",
+      "D": "Kruskal-Algorithmus"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 133,
+    "page": 267,
+    "category": "Fluss in Graphen",
+    "question": "Wie funktioniert der Ford-Fulkerson-Algorithmus grundsätzlich?",
+    "options": {
+      "A": "Durch wiederholtes Finden und Augmentieren von Pfaden im Restnetzwerk, bis kein weiterer augmentierender Pfad mehr gefunden werden kann",
+      "B": "Durch kontinuierliches Reduzieren der Kapazitäten aller Kanten auf dem gefundenen Pfad auf 0",
+      "C": "Durch Sortieren der Kanten nach Kapazität und Hinzufügen zum Fluss",
+      "D": "Durch Entfernen aller Zyklen im Netzwerk"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 134,
+    "page": 269,
+    "category": "Fluss in Graphen",
+    "question": "Welche Bedingung muss ein augmentierender Pfad im Ford- Fulkerson-Algorithmus erfüllen?",
+    "options": {
+      "A": "Er muss nach einem strikten Schema (was vorgegeben ist) gefunden werden",
+      "B": "Er muss alle Knoten im Graphen enthalten",
+      "C": "Er muss von der Quelle zum Ziel führen und entlang des Pfades positive Restkapazitäten haben",
+      "D": "Er muss genau die Hälfte der Knoten im Graphen enthalten"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 135,
+    "page": 271,
+    "category": "Fluss in Graphen",
+    "question": "Was passiert, wenn im Ford-Fulkerson-Algorithmus kein augmentierender Pfad mehr gefunden werden kann?",
+    "options": {
+      "A": "Der aktuelle Fluss wird zum maximalen Fluss",
+      "B": "Der Algorithmus beginnt von vorne mit dem Restnetzwerk",
+      "C": "Der aktuelle Fluss wird halbiert und die Suche nach Pfaden wird fortgesetzt",
+      "D": "Der Algorithmus gibt einen Fehler aus"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 136,
+    "page": 273,
+    "category": "String Matching",
+    "question": "Was ist das Ziel des String-Matching-Problems?",
+    "options": {
+      "A": "Einen Graphen der Strings erkennt formal angeben",
+      "B": "Einen Teilstring in einem größeren String zu finden",
+      "C": "Zwei Strings zu kombinieren in besonderer Weise",
+      "D": "Einen String zu komprimieren mithilfe eines anderen Strings und der „Matching-Strategie“"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 137,
+    "page": 275,
+    "category": "String Matching",
+    "question": "Wie funktioniert der Brute-Force-Algorithmus für String-Matching?",
+    "options": {
+      "A": "Er verwendet eine Tabelle zur Beschleunigung der Suche",
+      "B": "Er sucht das Pattern an allen möglichen Positionen im Text",
+      "C": "Er sucht an zufälligen Stellen im Text nach dem Pattern",
+      "D": "Er probiert jede String- Kombination (Reihenfolge der Buchstaben) aus, ob sie matcht"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 138,
+    "page": 277,
+    "category": "String Matching",
+    "question": "Was beschreibt die Präfix-Tabelle im Knuth-Morris-Pratt- Algorithmus?",
+    "options": {
+      "A": "Die Positionen der letzten Vorkommen von Zeichen im Muster",
+      "B": "Die Längen der längsten Präfixe des Musters, die auch Suffixe sind",
+      "C": "Die Positionen der längsten Suffixe im Text",
+      "D": "Die Anzahl der Vergleiche im Algorithmus"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 139,
+    "page": 279,
+    "category": "String Matching",
+    "question": "Was beschreibt die last-Tabelle im Boyer-Moore-Algorithmus?",
+    "options": {
+      "A": "Die Positionen der letzten Vorkommen von Zeichen im Muster",
+      "B": "Die Längen der längsten Präfixe des Musters, die auch Suffixe sind",
+      "C": "Die Positionen der längsten Suffixe im Text",
+      "D": "Die Anzahl der Vergleiche im Algorithmus"
+    },
+    "answer": "A",
+    "figure": false
+  },
+  {
+    "id": 140,
+    "page": 281,
+    "category": "String Matching",
+    "question": "Wie vergleicht der Boyer-Moore-Algorithmus",
+    "options": {
+      "A": "Pattern an erste Stelle im Text setzen, im Pattern von links nach rechts",
+      "B": "Pattern an erste Stelle im Text setzen, im Pattern von rechts nach links",
+      "C": "Pattern an letzte Stelle im Text setzen, im Pattern von links nach rechts",
+      "D": "Pattern an letzte Stelle im Text setzen, im Pattern von rechts nach links"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 141,
+    "page": 283,
+    "category": "String Matching",
+    "question": "Wie verwendet der Boyer-Moore-Algorithmus die Last-Tabelle?",
+    "options": {
+      "A": "Zum Vergleich der Zeichen im Muster von links nach rechts",
+      "B": "Zum Vergleich der Zeichen im Muster und zum Überspringen von nicht passenden Zeichen",
+      "C": "Zur Berechnung der Präfix- Tabelle",
+      "D": "Zur Berechnung der Shift- Tabelle"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 142,
+    "page": 285,
+    "category": "String Matching",
+    "question": "Welche Zuordnung ist korrekt? GS: Good Suffix BC: Bad Character",
+    "options": {
+      "A": "GS verwendet suffix und last Tabelle BC verwendet die shift Tabelle",
+      "B": "GS verwendet die suffix Tabelle BC verwendet die last und shift Tabelle",
+      "C": "GS verwendet die suffix und shift Tabelle BC verwendet die last Tabelle",
+      "D": "GS verwendet die last Tabelle BC verwendet die suffix und shift Tabelle"
+    },
+    "answer": "C",
+    "figure": false
+  },
+  {
+    "id": 143,
+    "page": 287,
+    "category": "String Matching",
+    "question": "Welche Eigenschaft hat der Knuth-Morris-Pratt-Algorithmus im Vergleich zum Brute-Force-Algorithmus?",
+    "options": {
+      "A": "Er hat eine höhere durchschnittliche Laufzeit",
+      "B": "Er verwendet zusätzliche Speicherplatz für die Präfix- Tabelle",
+      "C": "Er benötigt weniger Vergleiche und weniger Speicherplatz",
+      "D": "Er kann nur für kleine Muster angewendet werden, da er sonst einen Fehler wirft"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 144,
+    "page": 289,
+    "category": "String Matching",
+    "question": "Was passiert, wenn im Boyer-Moore-Algorithmus ein Fehlvergleich auftritt?",
+    "options": {
+      "A": "Das Muster wird um eine Position nach rechts verschoben",
+      "B": "GS und BC werden verwendet, um das Pattern zu analysieren und so weit wie möglich nach rechts zu verschieben",
+      "C": "GS und BC werden verwendet, um den Text zu analysieren und das Pattern so weit wie möglich nach rechts zu verschieben",
+      "D": "Der Algorithmus bricht ab"
+    },
+    "answer": "B",
+    "figure": false
+  },
+  {
+    "id": 145,
+    "page": 291,
+    "category": "String Matching",
+    "question": "Was für Informationen verwendet der Knuth-Morris-Pratt Algorithmus?",
+    "options": {
+      "A": "Nur Positive Informationen",
+      "B": "Positive Informationen und Zusatzinformationen",
+      "C": "Positive, negative Informationen und Zusatzinformationen",
+      "D": "Nur negative Informationen"
+    },
+    "answer": "A",
+    "figure": false
+  }
+]
